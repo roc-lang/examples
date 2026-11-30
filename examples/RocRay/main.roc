@@ -1,6 +1,6 @@
 ### start snippet header
 app [Model, program] {
-	roc: "0.1.0",
+	roc: "nightly-2026-11-30-67e986d",
 	rr: platform "https://github.com/lukewilliamboswell/roc-ray/releases/download/0.12.3/default-5dNxpAJgNbQLwNCvyiSS44ReCG5bm2v34uKzFQH97rWC.tar.zst",
 }
 
