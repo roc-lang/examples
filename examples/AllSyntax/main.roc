@@ -1,5 +1,5 @@
 app [main!] {
-	roc: "0.1.0-RC1",
+	roc: "0.1.0",
 }
 
 import "README.md" as readme : Str # You can also import with the type `List(U8)`

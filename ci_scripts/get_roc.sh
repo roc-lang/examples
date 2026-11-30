@@ -4,7 +4,7 @@
 # roc_nightly/<version>/ first if needed.
 # The version is a nightly tag or a release as pinned in an example header.
 # Usage: ./ci_scripts/get_roc.sh nightly-2026-10-09-258ab27
-#        ./ci_scripts/get_roc.sh 0.1.0-RC1
+#        ./ci_scripts/get_roc.sh 0.1.0
 
 set -euo pipefail
 
@@ -36,10 +36,8 @@ if [[ "$tag" =~ ^nightly-([0-9]{4}-[0-9]{2}-[0-9]{2}-[0-9a-f]+)$ ]]; then
   readonly archive="roc_nightly-$arch-$date_sha"
   readonly url="https://github.com/roc-lang/nightlies/releases/download/$tag/$archive.$ext"
 elif [[ "$tag" =~ ^[0-9]+\.[0-9]+\.[0-9]+(-[A-Za-z0-9.]+)?$ ]]; then
-  # A pin like 0.1.0-RC1 is the release 0.1.0_RC1, `roc version` prints it with an underscore.
-  readonly release="${tag//-/_}"
-  readonly archive="roc-$arch-$release"
-  readonly url="https://github.com/roc-lang/roc/releases/download/$release/$archive.$ext"
+  readonly archive="roc-$arch-$tag"
+  readonly url="https://github.com/roc-lang/roc/releases/download/$tag/$archive.$ext"
 else
   echo "expected a nightly tag like nightly-2026-10-09-258ab27 or a release like 0.1.0, got: $tag" >&2
   exit 1

@@ -1,5 +1,5 @@
 app [] {
-	roc: "0.1.0-RC1",
+	roc: "0.1.0",
 }
 
 ### start snippet example
