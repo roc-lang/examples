@@ -27,18 +27,18 @@ app [main!] {
 ```
 
 Examples are upgraded one by one, so different examples can use different Roc versions. This way an example that depends on a platform that was not updated yet does not hold back the others.
-The examples use the [0.1.0_RC1 release](https://github.com/roc-lang/roc/releases/tag/0.1.0_RC1), written as `0.1.0-RC1` in the pin. An example whose platform does not work with the release yet can pin a nightly instead, as `nightly-YYYY-MM-DD-hash`.
+The examples use the [0.1.0 release](https://github.com/roc-lang/roc/releases/tag/0.1.0), written as `0.1.0` in the pin. An example whose platform does not work with the release yet can pin a nightly instead, as `nightly-YYYY-MM-DD-hash`.
 The CI downloads the pinned version of each example, you can do the same locally:
 
 - `./ci_scripts/test_example.sh HelloWorld` tests one example with its pinned version (set `ROC` to use another roc binary).
 - `./ci_scripts/all_tests.sh` tests all examples.
-- `./ci_scripts/update_roc_version.sh VERSION [EXAMPLE_NAME...]` changes the pin without testing, `VERSION` is a nightly tag or a release like `0.1.0-RC1`.
+- `./ci_scripts/update_roc_version.sh VERSION [EXAMPLE_NAME...]` changes the pin without testing, `VERSION` is a nightly tag or a release like `0.1.0`.
 
 On Windows, run the scripts in an [MSYS2](https://www.msys2.org) shell after `pacman -S expect unzip`, Git Bash has no `expect`.
 
 The `Check Roc nightly` workflow runs daily, it pins all examples to the latest nightly and runs the tests on a branch. Nothing is opened when that works, a pull request is only opened (mentioning the maintainer) when the upgrade fails.
 
-New examples need a pin in their `app` header (`app [] { roc: "0.1.0-RC1" }` is enough for a file that only has tests) and an entry in `ci_scripts/test_example.sh`.
+New examples need a pin in their `app` header (`app [] { roc: "0.1.0" }` is enough for a file that only has tests) and an entry in `ci_scripts/test_example.sh`.
 
 ## Contribution Tips
 

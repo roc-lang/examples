@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-# Checks that every example pins exactly one Roc version in its header, e.g. roc: "0.1.0-RC1" or roc: "nightly-2026-10-09-258ab27".
+# Checks that every example pins exactly one Roc version in its header, e.g. roc: "0.1.0" or roc: "nightly-2026-10-09-258ab27".
 # Each example is tested with its own pinned version, so examples can be upgraded one by one.
 
 set -euo pipefail

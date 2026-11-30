@@ -1,6 +1,6 @@
 ### start snippet header
 app [] {
-	roc: "0.1.0-RC1",
+	roc: "0.1.0",
 	unicode: "https://github.com/roc-lang/unicode/releases/download/4.3.3/AJfFMmhvmbgn7THAF1E1sofC3dZaVWPFmVV7GH8Bc7k7.tar.zst",
 }
 

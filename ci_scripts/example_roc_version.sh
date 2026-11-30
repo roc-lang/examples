@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-# Prints the Roc version that an example pins in its header, e.g. nightly-2026-10-09-258ab27 or 0.1.0-RC1.
+# Prints the Roc version that an example pins in its header, e.g. nightly-2026-10-09-258ab27 or 0.1.0.
 # Usage: ./ci_scripts/example_roc_version.sh examples/Commands
 
 set -euo pipefail

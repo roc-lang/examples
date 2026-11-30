@@ -1,7 +1,7 @@
 ### start snippet header
 app [] {
 	greetings: "package/main.roc",
-	roc: "0.1.0-RC1",
+	roc: "0.1.0",
 }
 
 ### end snippet header

@@ -14,7 +14,7 @@ readonly new_version="$1"
 shift
 
 if [[ ! "$new_version" =~ ^(nightly-[0-9]{4}-[0-9]{2}-[0-9]{2}-[0-9a-f]+|[0-9]+\.[0-9]+\.[0-9]+(-[A-Za-z0-9.]+)?)$ ]]; then
-  echo "expected a nightly tag like nightly-2026-08-10-7df8509 or a release like 0.1.0-RC1, got: $new_version" >&2
+  echo "expected a nightly tag like nightly-2026-08-10-7df8509 or a release like 0.1.0, got: $new_version" >&2
   exit 1
 fi
 
