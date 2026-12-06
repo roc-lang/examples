@@ -22,6 +22,7 @@ Hello, world! (using alias)
 The color is red.
 78
 Success
+Ok(Multiply(42))
 Line 1
 Line 2
 Line 3
