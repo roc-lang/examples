@@ -1,5 +1,5 @@
 app [main!] {
-	roc: "0.1.0",
+	roc: "nightly-2026-11-30-67e986d",
 }
 
 ### start snippet numeral
